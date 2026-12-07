@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 900" font-family="Arial, sans-serif">
+<rect width="1000" height="900" fill="#ffffff"/>
+<rect x="20" y="20" width="960" height="60" fill="#fff" stroke="#999" stroke-width="2"/>
+<text x="40" y="58" font-size="22" font-weight="bold">iOS Store Bălți</text>
+<text x="330" y="56" font-size="16" fill="#555">Acasă   Oferte   Catalog   Servicii   Trade-in   Contact</text>
+<rect x="890" y="32" width="75" height="36" fill="#eee" stroke="#999" stroke-width="2"/>
+<text x="900" y="56" font-size="13" fill="#555">RO | RU</text>
+<rect x="20" y="90" width="960" height="40" fill="#ebebeb" stroke="#999" stroke-width="2"/>
+<text x="40" y="116" font-size="15" fill="#555">iPhone    MacBook    iPad    AirPods    Accesorii    iPhone mai ieftin</text>
+<rect x="20" y="145" width="960" height="300" fill="#ebebeb" stroke="#999" stroke-width="2"/>
+<text x="60" y="200" font-size="20" fill="#969696">Imagine produs principal</text>
+<text x="60" y="290" font-size="34" font-weight="bold">Titlu ofertă principală</text>
+<text x="60" y="335" font-size="18" fill="#555">Descriere scurtă a ofertei</text>
+<rect x="60" y="370" width="170" height="45" fill="#d2d2d2" stroke="#999" stroke-width="2"/>
+<text x="90" y="398" font-size="16" fill="#555">Rezervă acum</text>
+<rect x="250" y="370" width="170" height="45" fill="#fff" stroke="#999" stroke-width="2"/>
+<text x="285" y="398" font-size="16" fill="#555">Vezi culorile</text>
+<text x="30" y="480" font-size="22" font-weight="bold">Alege categoria</text>
+<rect x="20" y="500" width="180" height="110" fill="#ebebeb" stroke="#999" stroke-width="2"/>
+<rect x="216" y="500" width="180" height="110" fill="#ebebeb" stroke="#999" stroke-width="2"/>
+<rect x="412" y="500" width="180" height="110" fill="#ebebeb" stroke="#999" stroke-width="2"/>
+<rect x="608" y="500" width="180" height="110" fill="#ebebeb" stroke="#999" stroke-width="2"/>
+<rect x="804" y="500" width="176" height="110" fill="#ebebeb" stroke="#999" stroke-width="2"/>
+<text x="80" y="560" font-size="18" fill="#555">iPhone</text>
+<text x="285" y="560" font-size="18" fill="#555">iPad</text>
+<text x="470" y="560" font-size="18" fill="#555">MacBook</text>
+<text x="665" y="560" font-size="18" fill="#555">AirPods</text>
+<text x="860" y="560" font-size="18" fill="#555">Folosite</text>
+<text x="30" y="650" font-size="22" font-weight="bold">Oferte</text>
+<rect x="20" y="665" width="310" height="215" fill="#fff" stroke="#999" stroke-width="2"/>
+<rect x="346" y="665" width="310" height="215" fill="#fff" stroke="#999" stroke-width="2"/>
+<rect x="672" y="665" width="308" height="215" fill="#fff" stroke="#999" stroke-width="2"/>
+<rect x="30" y="675" width="290" height="110" fill="#ebebeb" stroke="#999" stroke-width="2"/>
+<rect x="356" y="675" width="290" height="110" fill="#ebebeb" stroke="#999" stroke-width="2"/>
+<rect x="682" y="675" width="288" height="110" fill="#ebebeb" stroke="#999" stroke-width="2"/>
+<text x="165" y="735" font-size="16" fill="#969696">foto</text>
+<text x="491" y="735" font-size="16" fill="#969696">foto</text>
+<text x="817" y="735" font-size="16" fill="#969696">foto</text>
+<text x="35" y="815" font-size="14">Model · memorie · culoare</text>
+<text x="361" y="815" font-size="14">Model · memorie · culoare</text>
+<text x="687" y="815" font-size="14">Model · memorie · culoare</text>
+<text x="35" y="840" font-size="13" fill="#555">Baterie · stare · preț MDL</text>
+<text x="361" y="840" font-size="13" fill="#555">Baterie · stare · preț MDL</text>
+<text x="687" y="840" font-size="13" fill="#555">Baterie · stare · preț MDL</text>
+</svg>
