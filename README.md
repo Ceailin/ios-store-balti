@@ -11,3 +11,6 @@ Site de prezentare pentru un magazin de produse Apple din Bălți. Clientul vede
 - Pagina de servicii (reparații și diagnoză)
 - Limbă RO / RU și temă întunecată
 - Panou de administrare pentru produse, stoc și rezervări
+## Cum se deschide proiectul
+
+Siteul rulează online la https://ios-store.calinfintina.workers.dev. Pentru a-l deschide local, descarcă repository-ul și deschide fișierul principal într-un browser.
